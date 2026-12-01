@@ -1,4 +1,5 @@
-print("Heyyyyyy!!! My name iis Eli Deicous and this is my old macdonald lyric program!!!")
+
+int("Heyyyyyy!!! My name iis Eli Deicous and this is my old macdonald lyric program!!!")
 
 
 
@@ -12,10 +13,9 @@ w ="With a"
 
 
 
-
+print(f"{omd} 
 
 input("press any button to kill the program. Dw it wont hurt!)"
-
 
 
 
