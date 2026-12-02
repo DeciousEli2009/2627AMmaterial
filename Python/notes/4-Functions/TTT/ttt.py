@@ -1,5 +1,5 @@
 #import at the very top
-
+import random
 #global variable
 gameboard=[[" "," "," "],
            [" "," "," "],
@@ -42,9 +42,35 @@ def checkForCAT(board):
 
 
 
+
+def computerMove(board):
+    print(f"It is CPU's turn")
+    row =random.randint(0,2)
+    col =random.randint(0,2)
+    validSpot=False
+    while(not validSpot):
+        if (row in range(3) and col in range(3)):
+            if board[row][col] == " ":
+                validSpot=True
+                break
+            print("Seat Taken",end=" - ")
+        print("Invalid Spot")
+        row =int(input("row: "))-1    
+        col =int(input("col: "))-1    
+    board[row][col]="c"
+
+
+
+
+
+
+
+
 def checkForWinner(p,gameboard):
     return False
 #   vertical
+for r in range(len(board)):
+    if board[0][r] == board[1][r] and board [1][r] == board[2]
 #   horizontal
     for r in board:
         if r[0] == r[1] and r[1] == r[2] and r[0] != " ":
@@ -52,10 +78,11 @@ def checkForWinner(p,gameboard):
             print(f"{p}")
             return True
 #   diagonal
-if board[0][0] == board[1][1] and board[2][2] and board[0][0] != " ":
+if board[0][0] == board[1][1] and board[1][1] == board[2][2] and board[0][0] != " ":
     print("Winner Winner Turkey Dinner!!")
     print(f"{p} won!")
     return True
+
 return False
 
 

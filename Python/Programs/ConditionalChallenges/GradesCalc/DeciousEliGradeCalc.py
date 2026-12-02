@@ -1,3 +1,5 @@
+print("Hello I am Eli Decious and this is my grade calculator. I hope you enkoy, and also I hope your grade isn't too low!!")
+
 score = int(input("Put the percentage on the assignment: "))
 
 # Letter grade setup
